@@ -1,0 +1,17 @@
+body {
+  background-color: #74342B;
+  color: #EDDBC2;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.my-work {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.work-card {
+  padding: 15px 0;
+  border-bottom: 2px solid #D18F8F;
+}
